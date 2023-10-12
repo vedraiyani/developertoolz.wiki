@@ -1,6 +1,6 @@
 Welcome to the developertoolz wiki!
 
-We have initially released below tools within the mentioned categories:
+We are supporting below tools within the mentioned categories:
 
 | Category        | Tools                                          |
 |-----------------|------------------------------------------------|
